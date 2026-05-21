@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" name="com.example.CalcTest" time="0.059" tests="4" errors="0" skipped="0" failures="0">
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" name="com.example.CalcTest" time="0.062" tests="5" errors="0" skipped="0" failures="1">
   <properties>
     <property name="java.specification.version" value="21"/>
     <property name="sun.cpu.isalist" value="amd64"/>
@@ -15,7 +15,7 @@
     <property name="user.country" value="JP"/>
     <property name="sun.java.launcher" value="SUN_STANDARD"/>
     <property name="sun.boot.library.path" value="F:\r08_dev\r08_dev\jdk-21.0.9\bin"/>
-    <property name="sun.java.command" value="C:\Users\123\AppData\Local\Temp\surefire12153984369407990936\surefirebooter16878710049689796829.jar C:\Users\123\AppData\Local\Temp\surefire12153984369407990936 2026-05-14T11-56-25_432-jvmRun1 surefire12040763450971977743tmp surefire_03586583574490295124tmp"/>
+    <property name="sun.java.command" value="C:\Users\123\AppData\Local\Temp\surefire6803500078007229360\surefirebooter8859211609549874147.jar C:\Users\123\AppData\Local\Temp\surefire6803500078007229360 2026-05-21T12-13-26_539-jvmRun1 surefire8291767370055384836tmp surefire_05514290136134386070tmp"/>
     <property name="jdk.debug" value="release"/>
     <property name="test" value="com.example.CalcTest"/>
     <property name="surefire.test.class.path" value="F:\r08_dev\r08_dev\workspace\junit-test01\target\test-classes;F:\r08_dev\r08_dev\workspace\junit-test01\target\classes;C:\Users\123\.m2\repository\org\assertj\assertj-core\3.16.0\assertj-core-3.16.0.jar;C:\Users\123\.m2\repository\org\junit\platform\junit-platform-surefire-provider\1.3.2\junit-platform-surefire-provider-1.3.2.jar;C:\Users\123\.m2\repository\org\apiguardian\apiguardian-api\1.0.0\apiguardian-api-1.0.0.jar;C:\Users\123\.m2\repository\org\junit\platform\junit-platform-launcher\1.3.2\junit-platform-launcher-1.3.2.jar;C:\Users\123\.m2\repository\org\apache\maven\surefire\surefire-api\2.22.0\surefire-api-2.22.0.jar;C:\Users\123\.m2\repository\org\apache\maven\surefire\surefire-logger-api\2.22.0\surefire-logger-api-2.22.0.jar;C:\Users\123\.m2\repository\org\apache\maven\surefire\common-java5\2.22.0\common-java5-2.22.0.jar;C:\Users\123\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.6.2\junit-jupiter-engine-5.6.2.jar;C:\Users\123\.m2\repository\org\junit\platform\junit-platform-engine\1.6.2\junit-platform-engine-1.6.2.jar;C:\Users\123\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.6.2\junit-jupiter-api-5.6.2.jar;C:\Users\123\.m2\repository\org\opentest4j\opentest4j\1.2.0\opentest4j-1.2.0.jar;C:\Users\123\.m2\repository\org\junit\platform\junit-platform-commons\1.6.2\junit-platform-commons-1.6.2.jar;"/>
@@ -31,7 +31,7 @@
     <property name="line.separator" value="&#10;"/>
     <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
     <property name="java.specification.name" value="Java Platform API Specification"/>
-    <property name="surefire.real.class.path" value="C:\Users\123\AppData\Local\Temp\surefire12153984369407990936\surefirebooter16878710049689796829.jar"/>
+    <property name="surefire.real.class.path" value="C:\Users\123\AppData\Local\Temp\surefire6803500078007229360\surefirebooter8859211609549874147.jar"/>
     <property name="user.script" value=""/>
     <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
     <property name="java.runtime.version" value="21.0.9+7-LTS-338"/>
@@ -60,8 +60,19 @@
     <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
     <property name="java.class.version" value="65.0"/>
   </properties>
-  <testcase name="divテスト_正常" classname="com.example.CalcTest" time="0.042"/>
+  <testcase name="divテスト_正常" classname="com.example.CalcTest" time="0.039"/>
+  <testcase name="divテスト_異常" classname="com.example.CalcTest" time="0.011">
+    <failure message="[異常＿除算結果の確認] &#10;Expecting:&#10; &lt;&quot;/ by zero&quot;&gt;&#10;to start with:&#10; &lt;&quot;by zero&quot;&gt;&#10;" type="java.lang.AssertionError"><![CDATA[java.lang.AssertionError: 
+[異常＿除算結果の確認] 
+Expecting:
+ <"/ by zero">
+to start with:
+ <"by zero">
+
+	at com.example.CalcTest.divテスト_異常(CalcTest.java:48)
+]]></failure>
+  </testcase>
   <testcase name="mulテスト_正常" classname="com.example.CalcTest" time="0"/>
-  <testcase name="subテスト_正常" classname="com.example.CalcTest" time="0"/>
+  <testcase name="subテスト_正常" classname="com.example.CalcTest" time="0.001"/>
   <testcase name="addテスト_正常" classname="com.example.CalcTest" time="0.001"/>
 </testsuite>

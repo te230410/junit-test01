@@ -1,5 +1,7 @@
 package com.example;
+
 import static org.assertj.core.api.Assertions.assertThat;
+import static org.assertj.core.api.Assertions.catchThrowable;
 import org.junit.jupiter.api.AfterAll;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import org.junit.jupiter.api.BeforeAll;
@@ -29,8 +31,21 @@ public class CalcTest {
     void divテスト_正常() {
         assertEquals(calc.div(1,2),0);
         assertThat(calc.div(1,2))
-            .as("除算結果の確認")
+            .as("正常＿除算結果の確認")
             .isEqualTo(0);
+    }
+    @Test
+    void divテスト_異常() {
+        Throwable exception = 
+        catchThrowable( () -> {
+            calc.div(4,0);
+        } );
+
+        //
+        assertThat(exception)
+        .as("異常＿除算結果の確認")
+        .isInstanceOf(ArithmeticException.class)
+        .hasMessageStartingWith("by zero");
     }
     @Test
     void mulテスト_正常() {

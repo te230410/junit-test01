@@ -1,4 +1,14 @@
 -------------------------------------------------------------------------------
 Test set: com.example.CalcTest
 -------------------------------------------------------------------------------
-Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.059 s - in com.example.CalcTest
+Tests run: 5, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 0.062 s <<< FAILURE! - in com.example.CalcTest
+divテスト_異常  Time elapsed: 0.011 s  <<< FAILURE!
+java.lang.AssertionError: 
+[異常＿除算結果の確認] 
+Expecting:
+ <"/ by zero">
+to start with:
+ <"by zero">
+
+	at com.example.CalcTest.divテスト_異常(CalcTest.java:48)
+
